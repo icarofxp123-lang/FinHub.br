@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>FinHub — Análises Exclusivas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="analysis-container">
+
+    <h1 class="analysis-title"> Análises Exclusivas</h1>
+    <p class="analysis-sub">Acompanhe insights avançados e recomendações financeiras semanais.</p>
+
+    
+    <!-- Seção de destaques -->
+    <div class="analysis-section">
+        <h2> Destaques da Semana</h2>
+
+        <div class="analysis-cards">
+
+            <div class="analysis-card">
+                <h3>Alta do Bitcoin</h3>
+                <p>BTC apresentou forte valorização impulsionada pelo aumento de investidores institucionais.</p>
+                <span class="tag alta">Alta</span>
+            </div>
+
+            <div class="analysis-card">
+                <h3>Inflação Controlada</h3>
+                <p>Novo relatório do Banco Central indica estabilidade e base para cortes futuros.</p>
+                <span class="tag neutro">Estável</span>
+            </div>
+
+            <div class="analysis-card">
+                <h3>Bolsa em Forte Movimento</h3>
+                <p>Empresas de varejo e tecnologia puxam alta do índice Ibovespa.</p>
+                <span class="tag alta">Alta</span>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <!-- Gráfico fake (só visual, sem JS pesado) -->
+<div class="graph">
+    <svg id="trendChart" width="100%" height="150">
+        <polyline id="trendLine" points="" fill="none" stroke="#4CAF50" stroke-width="3"/>
+    </svg>
+</div>
+
+
+
+    <!-- Relatórios semanais -->
+    <div class="analysis-section">
+        <h2> Relatórios Semanais</h2>
+
+        <ul class="report-list">
+            <li>📄 Relatório #01 — Estratégias para 2025</li>
+            <li>📄 Relatório #02 — Protegendo seu dinheiro da inflação</li>
+            <li>📄 Relatório #03 — Setores que vão crescer no Brasil</li>
+            <li>📄 Relatório #04 — Oportunidades em renda fixa</li>
+        </ul>
+    </div>
+
+
+    <button class="back-btn" onclick="location.href='index.html'">
+        ← Voltar ao Painel Premium
+    </button>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

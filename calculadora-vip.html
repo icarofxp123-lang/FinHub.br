@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora VIP Financeira</title>
+<link rel="stylesheet" href="calculadora-vip.css">
+</head>
+<body>
+
+<h1>Calculadora VIP Financeira</h1>
+
+<div class="calculator">
+    <label>Investimento Inicial (R$):
+        <input id="initial" type="number" value="1000">
+    </label>
+
+    <label>Depósito Mensal (R$):
+        <input id="monthly" type="number" value="200">
+    </label>
+
+    <label>Taxa de Juros Anual (%):
+        <input id="rate" type="number" value="10">
+    </label>
+
+    <label>Período (anos):
+        <input id="years" type="number" value="5">
+    </label>
+
+    <button id="calculateBtn">Simular Investimento</button>
+
+    <div id="result"></div>
+</div>
+
+<svg id="chart" width="400" height="200">
+    <polyline id="trendLine" fill="none" stroke="lime" stroke-width="2"/>
+</svg>
+
+<script src="calculadora-vip.js"></script>
+</body>
+</html>
